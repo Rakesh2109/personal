@@ -28,7 +28,7 @@ function initFitWordmark() {
   const fit = () => {
     el.style.fontSize = `${PROBE}px`;
     const cs = getComputedStyle(parent);
-    const available = parent.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    const available = (parent.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)) * 0.98;
     const natural = el.offsetWidth;
     if (natural > 0) {
       el.style.fontSize = `${(PROBE * available) / natural}px`;
