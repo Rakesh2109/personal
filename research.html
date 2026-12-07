@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research — Rakesh Reddy Yakkati</title>
+  <meta name="description" content="Ph.D. research in enhancing Tsetlin Machines for real-time IoT intrusion detection, ESP32 on-device training, Booleanisation, post-training model integrity, and multi-sensor fusion." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23151412'/%3E%3Ccircle cx='49' cy='16' r='4.5' fill='%23b53d1e'/%3E%3Ctext x='15' y='45' font-family='Georgia,serif' font-style='italic' font-weight='bold' font-size='35' fill='%23efece4'%3ER%3C/text%3E%3C/svg%3E" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__id">
+        <a href="./index.html" class="brand">Rakesh Reddy Yakkati</a>
+        <span class="hud" id="local-clock" aria-hidden="true">Grimstad · --:--</span>
+      </div>
+      <nav class="topbar__nav" aria-label="Primary">
+        <a href="./index.html" class="link-line">Home</a>
+        <a href="./research.html" class="link-line is-current">Research</a>
+        <a href="./experience.html" class="link-line">Experience</a>
+        <a href="./publications.html" class="link-line">Papers (13)</a>
+        <a href="./contact.html" class="link-line">Contact</a>
+        <a href="./assets/resume.pdf" target="_blank" rel="noopener" class="btn-ink btn-sm">Resume ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero container">
+      <p class="eyebrow mono" data-hero>PH.D. RESEARCH · SECUREIOTM · UNIVERSITY OF AGDER</p>
+      <h1 class="display-title" data-hero>
+        Enhancing Tsetlin Machines for real-time <em class="serif">IDS</em>.
+      </h1>
+      <p class="lede" data-hero>
+        My doctoral thesis focuses on bringing logic-based, interpretable intrusion detection to ultra-constrained IoT microcontrollers—covering on-device training, compact Booleanisation, and post-training model integrity.
+      </p>
+    </section>
+
+    <section class="trace-panel" id="trace-section" aria-labelledby="trace-title">
+      <div class="container">
+        <div class="trace-panel__head">
+          <h2 id="trace-title" class="section-h">Four-stage edge pipeline</h2>
+          <span class="mono" style="color: var(--accent); font-size: 0.9rem;" id="stage-pct">000%</span>
+        </div>
+
+        <div class="trace-svg-wrap">
+          <svg id="pipeline-svg" viewBox="0 0 1000 180" role="img" aria-label="Four-stage embedded Tsetlin Machine pipeline">
+            <g fill="none" stroke="rgba(21, 20, 18, 0.14)" stroke-width="1.5" stroke-dasharray="4 6">
+              <path d="M 70 90 C 175 20, 255 20, 355 90" />
+              <path d="M 355 90 C 455 160, 535 160, 640 90" />
+              <path d="M 640 90 C 745 20, 825 20, 930 90" />
+            </g>
+            <g class="legs" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round">
+              <path pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" d="M 70 90 C 175 20, 255 20, 355 90" />
+              <path pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" d="M 355 90 C 455 160, 535 160, 640 90" />
+              <path pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" d="M 640 90 C 745 20, 825 20, 930 90" />
+            </g>
+            <g class="nodes">
+              <g transform="translate(70, 90)">
+                <circle r="11" class="node-outer" /><circle r="3.5" class="node-inner" />
+                <text y="34" text-anchor="middle" class="node-txt">01 TELEMETRY</text>
+              </g>
+              <g transform="translate(355, 90)">
+                <circle r="11" class="node-outer" /><circle r="3.5" class="node-inner" />
+                <text y="34" text-anchor="middle" class="node-txt">02 BOOLEANISATION</text>
+              </g>
+              <g transform="translate(640, 90)">
+                <circle r="11" class="node-outer" /><circle r="3.5" class="node-inner" />
+                <text y="34" text-anchor="middle" class="node-txt">03 ON-DEVICE TM</text>
+              </g>
+              <g transform="translate(930, 90)">
+                <circle r="11" class="node-outer" /><circle r="3.5" class="node-inner" />
+                <text y="34" text-anchor="middle" class="node-txt">04 INTEGRITY &amp; IDS</text>
+              </g>
+            </g>
+            <g class="rider" transform="translate(70, 90)">
+              <circle r="9" fill="var(--accent)" opacity="0.22" />
+              <circle r="3.5" fill="var(--ink)" />
+            </g>
+          </svg>
+        </div>
+
+        <div class="beat-rows" role="tablist" aria-label="Pipeline stages">
+          <button type="button" class="beat-row is-active" data-step="0">
+            <span class="mono beat-row__idx">01</span>
+            <strong>IoT &amp; Sensor Telemetry</strong>
+            <span>Ingesting constrained IoT network flows and RF/multi-sensor telemetry directly on edge nodes.</span>
+          </button>
+          <button type="button" class="beat-row" data-step="1">
+            <span class="mono beat-row__idx">02</span>
+            <strong>Compact Booleanisation</strong>
+            <span>Encoding continuous features into bit-packed Boolean literals tailored for low-footprint bitwise logic.</span>
+          </button>
+          <button type="button" class="beat-row" data-step="2">
+            <span class="mono beat-row__idx">03</span>
+            <strong>On-Device ESP32 Training</strong>
+            <span>Running resource-efficient embedded Tsetlin Machine training and inference within strict SRAM and energy budgets.</span>
+          </button>
+          <button type="button" class="beat-row" data-step="3">
+            <span class="mono beat-row__idx">04</span>
+            <strong>Tamper-Resilient IDS</strong>
+            <span>Analyzing post-training clause suppression and sign-aware weight nullification to protect deployed artifacts.</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2 class="section-h" style="margin-bottom: 1.6rem;" data-reveal>Active workstreams &amp; <em class="serif">systems</em></h2>
+
+      <div class="editorial-list">
+        <article class="ed-row" data-reveal style="--i: 0">
+          <div class="ed-row__date mono">STREAM 01</div>
+          <div class="ed-row__body">
+            <h3>Resource-Efficient On-Device Training on Microcontrollers</h3>
+            <p class="ed-row__place">ESP32 (S3, C3, P4) · FreeRTOS · PlatformIO · Embedded C</p>
+            <ul>
+              <li>Designing embedded Tsetlin Machine training loops that operate directly on resource-constrained IoT nodes without cloud offloading.</li>
+              <li>Profiling SRAM footprint, latency, and energy alongside scalable HPC benchmarking.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ed-row" data-reveal style="--i: 1">
+          <div class="ed-row__date mono">STREAM 02</div>
+          <div class="ed-row__body">
+            <h3>Edge Booleanisation &amp; Lightweight Intrusion Detection</h3>
+            <p class="ed-row__place">Network IDS · Bit-Packed Representations · Real-Time Edge AI</p>
+            <ul>
+              <li>Designing compact Booleanisation pipelines and lightweight Tsetlin clause architectures suited for real-time edge intrusion detection.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ed-row" data-reveal style="--i: 2">
+          <div class="ed-row__date mono">STREAM 03</div>
+          <div class="ed-row__body">
+            <h3>Post-Training Integrity of Tsetlin Machine Artifacts</h3>
+            <p class="ed-row__place">Adversarial ML · Clause Suppression · Sign-Aware Weight Nullification</p>
+            <ul>
+              <li>Investigating post-training tampering attacks on deployed Tsetlin Machine artifacts—analyzing clause suppression and sign-aware weight nullification—and designing defenses.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ed-row" data-reveal style="--i: 3">
+          <div class="ed-row__date mono">PRIOR LAB</div>
+          <div class="ed-row__body">
+            <h3>Multi-Sensor mmWave Radar, Vision &amp; RF Intelligence</h3>
+            <p class="ed-row__place">ACPS Research Group, UiA · TI mmWave 1842/2243 · ROS · USRP E312</p>
+            <ul>
+              <li>Integrated radar, RGB, thermal, and GNSS sensors in ROS; deployed lightweight models on Raspberry Pi 4, Jetson Nano, and Jetson AGX.</li>
+              <li>Built real-time mmWave spot-jamming detection, GNSS spoofing defense, UAV RF fingerprinting, and Wi-Fi CSI activity recognition pipelines.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner mono">
+      <span>© 2026 Rakesh Reddy Yakkati</span>
+      <div class="site-footer__links">
+        <a href="./index.html">Home</a>
+        <a href="./publications.html">Papers (13) →</a>
+        <a href="./experience.html">Experience →</a>
+        <a href="./contact.html">Contact →</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
