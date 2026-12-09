@@ -7,7 +7,7 @@ Static multi-page portfolio for **Rakesh Reddy Yakkati** (Ph.D. Researcher in Ma
 ## Pages
 - **Home:** `index.html`
 - **Research (`SecureIoTM` & Edge Systems):** `research.html`
-- **Published Papers (13 IEEE & Elsevier):** `publications.html`
+- **Published Papers (20 IEEE & Elsevier):** `publications.html`
 - **Experience & Technical Stack:** `experience.html`
 - **Contact & Documents:** `contact.html`
 
